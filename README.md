@@ -4,17 +4,7 @@ An interactive Retail Sales Dashboard built in **Microsoft Excel** to analyze sa
 
 This project demonstrates how Excel can be used to transform raw retail data into meaningful business insights using Pivot Tables, Pivot Charts, Slicers, KPIs, and Maps.
 
----
 
-## 📥 Interactive Dashboard
-
-You can download and explore the Excel dashboard here:
-
-**📊 [Retail Sales Performance Dashboard](./Retail-Sales-Performance-Dashboard.xlsx)**
-
-> *Use the slicers to interact with the dashboard and explore different business insights.*
-
----
 
 ## 🎯 Business Questions Answered
 
