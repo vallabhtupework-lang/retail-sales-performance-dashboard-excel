@@ -6,12 +6,6 @@ This project demonstrates how Excel can be used to transform raw retail data int
 
 ---
 
-## 📷 Dashboard Preview
-
-![Dashboard](dashboard.png)
-
----
-
 ## 📥 Interactive Dashboard
 
 You can download and explore the Excel dashboard here:
