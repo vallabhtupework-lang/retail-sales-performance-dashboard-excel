@@ -1,51 +1,39 @@
 # 📊 Retail Sales Performance Dashboard (Excel)
 
-An interactive Retail Sales Dashboard built in **Microsoft Excel** to analyze sales performance, customer purchasing behavior, product trends, delivery performance, and customer satisfaction.
-
-This project demonstrates how Excel can be used to transform raw retail data into meaningful business insights using Pivot Tables, Pivot Charts, Slicers, KPIs, and Maps.
-
-
-
-## 🎯 Business Questions Answered
-
-- How have sales changed over the last 13 weeks?
-- Which order channels do customers prefer?
-- How many products do customers usually buy?
-- Which product categories are the most popular?
-- What is the overall gender distribution of customers?
-- Where are our customers located?
-- How long does it take to deliver orders?
-- How satisfied are customers with their purchases?
+An interactive Excel dashboard that analyzes retail sales performance, customer behavior, product trends, delivery performance, and customer satisfaction using data visualization techniques.
 
 ---
 
-## 📈 Key Performance Indicators (KPIs)
+# 📖 Overview
 
-| KPI | Value |
-|------|------:|
-| Total Orders | **868** |
-| Total Quantity Sold | **4,220** |
-| Total Sales Amount | **$229.4K** |
-| Average Customer Rating | **4.0 / 5** |
-| Average Days to Deliver | **2.5 Days** |
+This project focuses on transforming raw retail sales data into an interactive dashboard using Microsoft Excel. The dashboard provides insights into sales performance, customer demographics, purchasing behavior, product popularity, shipping efficiency, and customer satisfaction. It enables users to quickly monitor business performance through KPIs, charts, maps, and slicers.
 
 ---
 
-## 📊 Dashboard Features
+# 🎯 Problem Statement
 
-- Interactive slicers for filtering data
-- Sales trend analysis over the last 13 weeks
-- Order channel analysis (App, Instagram, Partner App, Target.com, Website)
-- Product category performance
-- Gender-wise customer analysis
-- Customer distribution by state
-- Delivery time analysis
-- Customer rating analysis
-- KPI summary cards
+Retail businesses generate large volumes of sales data, making it difficult to identify trends and monitor business performance. The objective of this project is to build an interactive dashboard that helps stakeholders answer important business questions and make data-driven decisions.
 
 ---
 
-## 🛠 Tools Used
+# 📂 Dataset
+
+The dataset contains retail sales transaction data, including:
+
+- Order ID
+- Customer Gender
+- Product Category
+- Order Channel
+- Sales Amount
+- Quantity
+- Customer Rating
+- Delivery Time
+- Customer Location
+- Order Date
+
+---
+
+# 🛠️ Tools and Technologies
 
 - Microsoft Excel
 - Pivot Tables
@@ -57,36 +45,66 @@ This project demonstrates how Excel can be used to transform raw retail data int
 
 ---
 
-## 💡 Key Insights
+# ⚙️ Methods
 
-- App is the most preferred order channel.
-- Female customers contribute the highest share of purchases.
+- Data Cleaning
+- Data Validation
+- Pivot Table Analysis
+- KPI Calculation
+- Interactive Dashboard Design
+- Trend Analysis
+- Customer Segmentation
+- Geographic Analysis
+
+---
+
+# 💡 Key Insights
+
+- The App is the most preferred purchasing channel.
+- Female customers contribute the highest percentage of sales.
 - Sales fluctuate across the 13-week period with noticeable peak weeks.
-- Average delivery time is only **2.5 days**, indicating efficient order fulfillment.
-- Customers are generally satisfied, with an average rating of **4.0/5**.
+- The average delivery time is **2.5 days**.
+- Customers are generally satisfied with an average rating of **4.0/5**.
+- Product demand varies significantly across different product categories.
 
 ---
 
-## 📂 Repository Structure
+# 📊 Dashboard
 
-```
-Retail-Sales-Performance-Dashboard/
-│
-├── Retail-Sales-Performance-Dashboard.xlsx
-├── dashboard.png
-└── README.md
-```
+<img width="1140" height="583" alt="Retail Sales Dashboard" src="https://github.com/user-attachments/assets/63bfb762-1d0f-4021-8dd5-2216d2c56748" />
 
 ---
 
-## 👨‍💻 Author
+# 🚀 How to Run this Project?
+
+1. Clone or download this repository.
+2. Open **Retail-Sales-Performance-Dashboard.xlsx** using Microsoft Excel.
+3. Enable editing if prompted.
+4. Use the slicers to interact with the dashboard.
+5. Explore different business insights through charts and KPIs.
+
+---
+
+# 📈 Results & Conclusion
+
+The dashboard provides a clear overview of retail business performance by combining sales, customer, product, and delivery metrics into a single interactive report. It helps identify sales trends, customer preferences, shipping performance, and areas for business improvement, enabling informed decision-making.
+
+---
+
+# 🔮 Future Work
+
+- Add monthly and yearly sales trend analysis.
+- Include profit and margin analysis.
+- Build customer segmentation using RFM analysis.
+- Integrate Power BI for advanced visualization.
+- Connect to a live database for real-time reporting.
+
+---
+
+# 👨‍💻 Author
 
 **Vallabh Tupe**
 
 📧 Email: vallabhtupework@gmail.com
 
 🔗 GitHub: https://github.com/YourGitHubUsername
-
----
-
-⭐ If you found this project interesting, feel free to give it a star!
